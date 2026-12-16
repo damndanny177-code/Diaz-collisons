@@ -1,0 +1,6 @@
+{
+  "name": "Marque Collision & Refinish",
+  "description": "Auto body damage camera scanner, repair timeline & materials estimator, and interactive virtual paint booth.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
